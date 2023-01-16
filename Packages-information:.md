@@ -1,1 +1,0 @@
-# Info about installed packages:
