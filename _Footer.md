@@ -1,0 +1,1 @@
+© 2023 IKCG - Industry Knowledge Course Assignment - Noroff VOC Oslo, Norway 
