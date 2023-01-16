@@ -1,8 +1,23 @@
-# Guidelines for repository:
+# Guidelines for different steps of our WorkFlow:
 
+## Jira:
+* Read the ticket assigned to you, don't do more than is described.
+* Need clarification: In issue, add a comment with Scrum masters <@name>
+* Need help?: In issue-ticket, add the "helpWanted" label, and write a comment with a description, keep it short and sweet.
+* Need new issue?:  
+
+## Repository:
+* Do not fork project, but work on branches on main project.
+* Create your branch in the issue-ticket on JIRA.
+* Remember to fetch/pull remote to your local repo and switch to new branch you created in Jira. 
 * Upload images and icons in the "Public/img" folder
 
+## Pull Requests:
+* Commit and pushed your changes with Jira-created branch to GitHub repo.
+* In GitHub repo: Add comment to your pull request that contains Jira-IKCG-<issue nr> and a link to the issue-ticket on Jira board.
+* Assign yourself under **<Assignee>** and the QAs under **<Reviewers>**.
 
+Info under is from chat GTP: 
 ## There are several ways to review code in GitHub, but some of the best practices include:
 
 1. Using the pull request feature: When a developer wants to make changes to a project, they can create a "pull request" in GitHub. This allows other team members to review the code changes and provide feedback before they are merged into the main branch.
