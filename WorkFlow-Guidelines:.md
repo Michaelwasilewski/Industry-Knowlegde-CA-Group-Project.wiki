@@ -5,17 +5,19 @@
 * Need clarification: In issue, add a comment with Scrum masters <@name>
 * Need help?: In issue-ticket, add the "helpWanted" label, and write a comment with a description, keep it short and sweet.
 * Need new issue?:  
+![copy-jira-issue-link](https://user-images.githubusercontent.com/60813876/213447963-47ec8851-8006-45b8-b8c0-6951d1cd2499.png)
 
 ## Repository:
-* Do not fork project, but work on branches on main project.
-* Create your branch in the issue-ticket on JIRA.
-* Remember to fetch/pull remote to your local repo and switch to new branch you created in Jira. 
+* Do not fork the project, but work on branches on the main project.
+* Create your branch in the issue ticket on JIRA.
+* Remember to fetch/pull the remote to your local repo and switch to new branch you created in Jira. 
 * Upload images and icons in the "Public/img" folder
 
 ## Pull Requests:
-* Commit and pushed your changes with Jira-created branch to GitHub repo.
-* In GitHub repo: Add comment to your pull request that contains Jira-IKCG-<issue nr> and a link to the issue-ticket on Jira board.
+* Commit and push your changes with the Jira-created branch to the GitHub repo.
+* In GitHub repo: Add a comment to your pull request that contains Jira-IKCG-<issue nr> and a link to the issue ticket on the Jira board.
 * Assign yourself under **<Assignee>** and the QAs under **<Reviewers>**.
+![in-github-after-push-commit-locally](https://user-images.githubusercontent.com/60813876/213447993-cc32b9f3-03b1-4ba1-822e-e65f75fc21e8.png)
 
 Info under is from chat GTP: 
 ## There are several ways to review code in GitHub, but some of the best practices include:
